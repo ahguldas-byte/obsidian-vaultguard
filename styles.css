@@ -1,0 +1,6 @@
+.vaultguard-modal h3 { margin-top: 0; }
+.vaultguard-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: rgba(239,68,68,.16); color: #ef4444; }
+.vaultguard-ok { background: rgba(16,185,129,.16); color: #10b981; }
+.vaultguard-list { max-height: 300px; overflow: auto; margin: 10px 0; border: 1px solid var(--background-modifier-border); border-radius: 8px; padding: 8px; }
+.vaultguard-row { display: flex; justify-content: space-between; padding: 5px 4px; border-bottom: 1px solid var(--background-modifier-border); font-size: 12.5px; }
+.vaultguard-row:last-child { border-bottom: none; }

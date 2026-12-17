@@ -1,0 +1,10 @@
+{
+  "id": "vaultguard-secret-shield",
+  "name": "VaultGuard — Secret Masker & Local Encryption",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Detect and 1-click mask leaked API keys, tokens, and secrets in Markdown notes, plus local AES-256-GCM block encryption (Pro).",
+  "author": "Ahmet Guldas",
+  "authorUrl": "https://github.com/ahguldas-byte",
+  "isDesktopOnly": false
+}
